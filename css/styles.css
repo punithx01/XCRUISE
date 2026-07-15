@@ -1,0 +1,262 @@
+/* reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    line-height:1.5;
+}
+
+
+/* navbar */
+
+.navbar{
+    background:#000033;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 20px;
+    height:12vh;
+    /* flex-direction: column; */
+}
+
+.logo img{
+    height:50px;
+    width: 50px;
+}
+
+.menu{
+    display:flex;
+    gap:20px;
+}
+.menu a{
+    color:white;
+    text-decoration:none;
+}
+/* hero */
+@media (max-width:768px) {
+      .navbar{
+        flex-direction:column;
+      }
+}
+@media (max-width:480px){
+    .navbar{
+        flex-direction: column;
+    }
+    .menu{
+        flex-direction: column;
+    }
+}
+.hero{
+    min-height: 70vh;
+    background-image:url( https://raw.githubusercontent.com/Mohak-Trivedi/xcruise-assets/refs/heads/master/hero-cruise.png) ;
+    background-size: cover;
+    background-position: center;
+    background-repeat:no-repeat;
+    display:flex;
+    align-items:center;
+    flex-direction: column;
+    justify-content: center;
+    color:white
+}
+button{
+    color:white;
+    background-color: #f8561b;
+    border: none;
+    border-radius: 12px;
+    padding:7px;
+    cursor: pointer;
+}
+.discover{
+    margin-top: 15px;
+    
+}
+.heading{
+    margin-left: 10px;
+    border-left: 5px solid orange ;
+    padding-left: 10px;
+
+}
+.popular{
+    margin-left:10px;
+    border-left: 5px solid orange ;
+    padding-left: 10px;
+    margin-bottom: 10px;
+    display:flex;
+    align-items: center;
+
+}
+.pills{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding:10px;
+    gap:10px;
+}
+.pill {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-right: 10px;
+}
+.pill img{
+    height: 2.5rem;
+    max-width: 2.5rem;
+    border-radius: 50%;
+
+
+}
+.pill span{
+    padding-left: 13px;
+}
+.pills div{
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px;
+    border-radius: 10px;
+}
+@media (max-width:480px){
+
+    .popular{
+        flex-direction: column;
+    }
+    .pills{
+        flex-direction: column;
+
+    }
+}
+.banner img{
+    width:100%;
+    height:220px;
+    display: block;
+    
+}
+.banner {
+    position: relative;
+    margin-bottom:10px;
+}
+.banner-text {
+    position: absolute;
+    bottom: 10px;   
+    color: white;
+}
+.cards{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:20px
+
+
+}
+
+.card {
+    cursor: pointer;
+    border-radius: 10px;
+    overflow: hidden;
+    gap:20px
+
+}
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+.card {
+    position:relative;
+
+
+}
+.card-text{
+    position:absolute;
+    bottom:15px;
+    left:5px;
+    color:white;
+}
+@media (max-width:768px){
+    .cards{
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+}
+@media(max-width:480px){
+    .cards{
+        grid-template-columns: repeat(1,1fr);
+    }
+}
+#contact{
+    text-align: center;
+    margin-bottom: 10px;
+
+}
+#contact h3{
+    display: inline-block;
+    margin-top: 15px;
+    border-bottom: 5px solid rgb(233, 222, 70);
+    margin-bottom:10px;
+}
+.contact_info{
+    display:flex;
+    align-items:center;
+    justify-content: space-evenly;
+    text-align: center; 
+
+}
+@media(max-width:768px){
+    .contact_info{
+        flex-direction: column;
+    }
+}
+footer{
+    background:#000033;
+    color:white;
+    padding:40px;
+}
+
+.footer_links{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+
+.footer_links h4{
+    margin-bottom:10px;
+}
+
+.footer_links p{
+    margin:6px 0;
+}
+
+.social-icons{
+    display:flex;
+    gap:10px;
+    margin-top:10px;
+}
+
+.social-icons img{
+    width:28px;
+    height:28px;
+}
+
+.footer_rights{
+    text-align:center;
+    margin-top:30px;}
+@media(max-width:768px){
+    .footer_links{
+        grid-template-columns:repeat(2,1fr);
+    }}
+@media(max-width:480px
+){.footer_links{
+    grid-template-columns:1fr;
+}
+
+.footer_links{
+    text-align:center;
+}
+
+.social-icons{
+    justify-content:center;
+}}
+
+
+
