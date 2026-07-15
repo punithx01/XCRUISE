@@ -221,6 +221,7 @@ footer{
 
 .footer_links h4{
     margin-bottom:10px;
+    color: gold;
 }
 
 .footer_links p{
@@ -256,7 +257,8 @@ footer{
 
 .social-icons{
     justify-content:center;
-}}
+}
+}
 
 
 
